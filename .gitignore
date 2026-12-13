@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+*.db
+*.db-shm
+*.db-wal
+*.db-journal
+*.sqlite3
+
+# Node / Frontend
+node_modules/
+frontend/dist/
+frontend/.env
+*.tsbuildinfo
+
+# Env & logs
+.env
+*.log
+.pytest_cache/
+uploads/
+backend/uploads/

@@ -1,0 +1,104 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root,
+  [data-theme="noir-brass"] {
+    color-scheme: dark;
+    --pos-bg: #07080b;
+    --pos-bg-pattern: radial-gradient(rgba(255, 255, 255, 0.045) 1px, transparent 1px);
+    --pos-bg-size: 24px 24px;
+    --pos-bg-glow: radial-gradient(ellipse 65% 42% at 22% -8%, rgba(217, 165, 76, 0.11), transparent 68%),
+      radial-gradient(ellipse 55% 40% at 88% 108%, rgba(16, 185, 129, 0.07), transparent 65%);
+    --pos-fg: #f4f1ea;
+    --pos-sidebar: #0a0b0f;
+    --pos-header: rgba(9, 10, 14, 0.82);
+    --pos-card: linear-gradient(180deg, rgba(21, 23, 30, 0.94) 0%, rgba(13, 15, 20, 0.98) 100%);
+    --pos-card-border: rgba(226, 184, 110, 0.14);
+    --pos-card-shadow: 0 18px 40px -18px rgba(0, 0, 0, 0.82), inset 0 1px 0 rgba(255, 240, 210, 0.06);
+    --pos-hero-bg: radial-gradient(circle at top right, rgba(226, 184, 110, 0.11), transparent 46%),
+      radial-gradient(circle at bottom left, rgba(16, 185, 129, 0.05), transparent 42%),
+      linear-gradient(180deg, rgba(24, 26, 34, 0.98) 0%, rgba(13, 15, 20, 0.99) 100%);
+    --pos-hero-border: rgba(226, 184, 110, 0.28);
+    --pos-scroll-track: #07080b;
+    --pos-scroll-thumb: #262933;
+    --pos-scroll-thumb-hover: #3e4354;
+  }
+
+  [data-theme="cyber-jade"] {
+    color-scheme: dark;
+    --pos-bg: #050908;
+    --pos-bg-pattern: radial-gradient(rgba(52, 211, 153, 0.055) 1px, transparent 1px);
+    --pos-bg-size: 24px 24px;
+    --pos-bg-glow: radial-gradient(ellipse 75% 42% at 50% -10%, rgba(16, 185, 129, 0.11), transparent 68%);
+    --pos-fg: #ecfdf5;
+    --pos-sidebar: #070d0c;
+    --pos-header: rgba(6, 11, 10, 0.84);
+    --pos-card: linear-gradient(180deg, rgba(13, 22, 20, 0.95) 0%, rgba(8, 14, 13, 0.98) 100%);
+    --pos-card-border: rgba(52, 211, 153, 0.15);
+    --pos-card-shadow: 0 18px 40px -18px rgba(0, 0, 0, 0.82), inset 0 1px 0 rgba(167, 243, 208, 0.06);
+    --pos-hero-bg: radial-gradient(circle at top right, rgba(16, 185, 129, 0.13), transparent 46%),
+      linear-gradient(180deg, rgba(15, 27, 24, 0.98) 0%, rgba(9, 15, 14, 0.99) 100%);
+    --pos-hero-border: rgba(52, 211, 153, 0.3);
+    --pos-scroll-track: #050908;
+    --pos-scroll-thumb: #182b26;
+    --pos-scroll-thumb-hover: #244039;
+  }
+
+  [data-theme="executive-light"] {
+    color-scheme: light;
+    --pos-bg: #f4f5f8;
+    --pos-bg-pattern: none;
+    --pos-bg-size: auto;
+    --pos-bg-glow: radial-gradient(ellipse 90% 45% at 50% -10%, rgba(15, 118, 110, 0.06), transparent 70%);
+    --pos-fg: #0f172a;
+    --pos-sidebar: #0f131a;
+    --pos-header: rgba(255, 255, 255, 0.86);
+    --pos-card: #ffffff;
+    --pos-card-border: rgba(15, 23, 42, 0.08);
+    --pos-card-shadow: 0 1px 2px rgba(15, 23, 42, 0.04), 0 10px 28px -12px rgba(15, 23, 42, 0.09);
+    --pos-hero-bg: linear-gradient(180deg, #ffffff 0%, #f8fafc 100%);
+    --pos-hero-border: rgba(15, 23, 42, 0.11);
+    --pos-scroll-track: #eef0f4;
+    --pos-scroll-thumb: #cbd5e1;
+    --pos-scroll-thumb-hover: #94a3b8;
+  }
+
+  body {
+    background-color: var(--pos-bg);
+    background-image: var(--pos-bg-glow), var(--pos-bg-pattern);
+    background-size: auto, var(--pos-bg-size);
+    background-attachment: fixed;
+    color: var(--pos-fg);
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+    transition: background-color 0.2s ease, color 0.2s ease;
+  }
+
+  ::-webkit-scrollbar {
+    width: 7px;
+    height: 7px;
+  }
+  ::-webkit-scrollbar-track {
+    background: var(--pos-scroll-track);
+  }
+  ::-webkit-scrollbar-thumb {
+    background: var(--pos-scroll-thumb);
+    border-radius: 9999px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: var(--pos-scroll-thumb-hover);
+  }
+}
+
+.glass-card {
+  background: var(--pos-card);
+  border: 1px solid var(--pos-card-border);
+  box-shadow: var(--pos-card-shadow);
+}
+
+.studio-hero {
+  background: var(--pos-hero-bg);
+  border: 1px solid var(--pos-hero-border);
+  box-shadow: var(--pos-card-shadow);
+}
